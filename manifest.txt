@@ -1,4 +1,4 @@
 # LotusGauges Firmware: <name> <version> <groesse> <sha256> <datei>
 obd_logger 1.32 1734560 5b6e078d79e0b7ee7f9e3356736a80d5393c35c0d8d18d9c63b332564d726214 obd_logger_1.32_ota.bin
 gmeter 1.33 2340464 9678d7093a18c7f2dcb9aab0dc8c66f2ef168bf2d264540c5dfac10f9ce611a9 gmeter_1.33_ota.bin
-speedrev 1.22 2389040 1a17b6c89c8442b5e0689d204ecc4cd9f28a0ce5683523a66210e898b87e8968 speedrev_1.22_ota.bin
+speedrev 1.23 2412928 3b304ab51536750fee557c86baa6d50122945d16188e82de6007a86ed4f6c568 speedrev_1.23_ota.bin
